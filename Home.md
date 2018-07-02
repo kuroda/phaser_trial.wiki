@@ -1,4 +1,4 @@
-* https://photonstorm.github.io/phaser3-docs/list_class.html
+* https://photonstorm.github.io/phaser3-docs/index.html
 * https://www.mapeditor.org/
 * https://www.joshmorony.com/how-to-create-an-animated-character-using-sprites-in-phaser/
 * https://phaser.io/tutorials/making-your-first-phaser-3-game/index
