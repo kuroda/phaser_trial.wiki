@@ -1,3 +1,12 @@
+## Sprite の作り方
+
+```
+$ cd app/javascript/images
+$ montage -background transparent -tile 3x3 -geometry +0+0 tiles/*.png tiles-sprite.png
+```
+
+## 参考資料
+
 * https://photonstorm.github.io/phaser3-docs/index.html
 * https://www.mapeditor.org/
 * https://www.joshmorony.com/how-to-create-an-animated-character-using-sprites-in-phaser/
