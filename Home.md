@@ -9,7 +9,8 @@ $ montage -background transparent -tile 3x3 -geometry +0+0 tiles/*.png tiles-spr
 
 ### 日本語
 
-* https://qiita.com/41semicolon/items/0d2f2509d4ac1558badb
+* https://qiita.com/41semicolon/items/0d2f2509d4ac1558badb - Phaser 3
+* http://www.iandprogram.net/entry/2015/04/24/235112 - Tiled
 
 ### 英語
 
