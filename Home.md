@@ -7,6 +7,12 @@ $ montage -background transparent -tile 3x3 -geometry +0+0 tiles/*.png tiles-spr
 
 ## 参考資料
 
+### 日本語
+
+* https://qiita.com/41semicolon/items/0d2f2509d4ac1558badb
+
+### 英語
+
 * https://photonstorm.github.io/phaser3-docs/index.html
 * https://www.mapeditor.org/
 * https://www.joshmorony.com/how-to-create-an-animated-character-using-sprites-in-phaser/
