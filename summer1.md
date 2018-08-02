@@ -19,3 +19,24 @@
 * 地面の1枚のタイル画像のサイズは `64x64` （幅64px、高さ64px）です。プレイヤー画像の各フレームのサイズは `48x64` （幅48px、高さ64px）です。そのため、プレイヤーは少し左寄りに表示されます。
 
 ![player-00](http://pub.oiax.jp/shin2018/dragon-player-0.png)
+
+### Step 3: プレイヤーの表示位置の調整
+
+[ソースコードの変更内容](https://github.com/kuroda/phaser_trial/commit/2fbe69d1656380bfe53c5fd3c921f3f4d412d5b1)
+
+> `player.setOrigin(-0.2, 0.1)`
+
+* `-0.2`: 20%右に寄せる
+* `0.1`: 10%上に寄せる
+
+### Step 4: 上下左右に向かせる
+
+[ソースコードの変更内容](https://github.com/kuroda/phaser_trial/commit/e64abce503601d2f38fe1d55f175fa956038c42f)
+
+### Step 5: 歩かせる
+
+[ソースコードの変更内容](https://github.com/kuroda/phaser_trial/commit/4b6a5dd00f43424e80a88826cd68a12523f7c557)
+
+### Step 6: 壁に当たったら立ち止まらせる
+
+[ソースコードの変更内容](https://github.com/kuroda/phaser_trial/commit/e85478e0a536d56514e2e5a306455ca71798812f)
