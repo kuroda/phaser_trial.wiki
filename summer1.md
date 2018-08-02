@@ -4,9 +4,18 @@
 
 ### Step 1: スプライト画像をダウンロード
 
-ダウンロードする画像の URL: https://opengameart.org/sites/default/files/universal-lpc-sprite_male_01_walk-3frame_2.png
+* https://opengameart.org/sites/default/files/universal-lpc-sprite_male_01_walk-3frame_2.png から画像をダウンロードしてください。
 
 ![歩く男性の画像](https://opengameart.org/sites/default/files/universal-lpc-sprite_male_01_walk-3frame_2.png)
+
+* ちなみに、各フレームには次のような番号が振られていますので、覚えておいてください。
+
+```
+[ 0] [ 1] [ 2]
+[ 3] [ 4] [ 5]
+[ 6] [ 7] [ 8]
+[ 9] [10] [11]
+```
 
 * ダウンロードした画像を `app/javascript/images` ディレクトリに `playr-sprite2.png` という名前で保存してください。
 
