@@ -21,6 +21,9 @@
 $ cd 
 $ cd projects/phaser_trial
 $ cd app/javascript/images/tiles
-$ montage *.png -tile 3x4 -geometry 64x64 -background transparent ../background-sprite.png
+$ montage *.png -tile 3x4 -geometry 64x64 -background transparent ../tiles-sprite.png
 ```
 
+### Step 5: メインマップに「池」を配置する。
+
+### Step 6: プレイヤーが「池」に入れないようにする。
