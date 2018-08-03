@@ -15,9 +15,12 @@
 
 ### Step 4: スプライト画像を作る
 
-* ターミナルで次のコマンドを実行する。
+* ターミナルで次のコマンド群を順に実行する。
 
 ```
-$
+$ cd 
+$ cd projects/phaser_trial
+$ cd app/javascript/images/tiles
+$ montage *.png -tile 3x4 -geometry 64x64 -background transparent ../background-sprite.png
 ```
 
