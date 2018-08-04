@@ -26,4 +26,7 @@ $ montage *.png -tile 3x4 -geometry 64x64 -background transparent ../tiles-sprit
 
 ### Step 5: メインマップに「池」を配置する。
 
+* Tiled で `public/dragon/main_map.tmx` を開いてマップを編集する。
+* `public/dragon/main_map.json` にデータをエクスポートする。 
+
 ### Step 6: プレイヤーが「池」に入れないようにする。
