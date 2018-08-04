@@ -24,6 +24,15 @@ $ ssh-keygen
 $ cat ~/.ssh/id_rsa.pub
 ```
 
+### git コマンドをセットアップ
+
+以下のコマンド群を順に実行してください。ただし、`XXXX` は自分のメールアドレス。`YYYY` は自分の名前（例: `Tsutomu Kuroda`）。
+
+```console
+$ git config --global user.email "XXXX"
+$ git config --global user.name "YYYY"
+```
+
 ### リポジトリをフォークする
 
 ブラウザで次のページを開く。
@@ -41,10 +50,13 @@ $ git remote add shin2018 git@github.com:XXXX/phaser_trial.git
 $ git fetch shin2018
 $ git checkout -b summer1
 $ git commit -m "1st commit"
-  247  git config --global user.email "t-kurod@oiax.jp"
-  248  git config --global user.name "Tsutomu Kuroda"
-  249  git commit -m "Add pond tile"
-  250  git status
-  251  git checkout -b add-pond
-  252  git push -u kuroda add-pond
+$ git push -u shin2018 summer1
 ```
+
+### リポジトリの状態を確認
+
+ブラウザで次のページを開く。ただし、`XXXX` は自分の GitHub アカウント名。
+
+> https://github.com/XXXX/phaser_trial
+
+ソースコードツリーを見て、自分のソースコードの最新状態が保存されていれば OK 。
