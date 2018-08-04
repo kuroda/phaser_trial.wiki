@@ -17,7 +17,7 @@
 [ 9] [10] [11]
 ```
 
-* ダウンロードした画像を `app/javascript/images` ディレクトリに `playr-sprite2.png` という名前で保存してください。
+* ダウンロードした画像を `app/javascript/images` ディレクトリに `player-sprite2.png` という名前で保存してください。
 
 ### Step 2: プレイヤーのスプライト画像を変更する
 
