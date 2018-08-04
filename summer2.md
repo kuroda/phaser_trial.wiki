@@ -30,3 +30,5 @@ $ montage *.png -tile 3x4 -geometry 64x64 -background transparent ../tiles-sprit
 * `public/dragon/main_map.json` にデータをエクスポートする。 
 
 ### Step 6: プレイヤーが「池」に入れないようにする。
+
+[ソースコードの変更内容](https://github.com/kuroda/phaser_trial/commit/b4bc80feebc8109caa488f6b40c8dbfeeb4a5a18)
