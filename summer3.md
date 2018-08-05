@@ -61,4 +61,6 @@ $ git push -u shin2018 summer1
 
 > https://github.com/XXXX/phaser_trial
 
+そして、ブランチを `summer1` に切り替えます。
+
 ソースコードツリーを見て、自分のソースコードの最新状態が保存されていれば OK 。
