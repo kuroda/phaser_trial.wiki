@@ -46,9 +46,11 @@ $ git config --global user.name "YYYY"
 以下のコマンド群を順に実行してください。ただし、`XXXX` は自分の GitHub アカウント名。
 
 ```console
+$ cd ~/projects/phaser_trial
 $ git remote add shin2018 git@github.com:XXXX/phaser_trial.git
 $ git fetch shin2018
 $ git checkout -b summer1
+$ git add .
 $ git commit -m "1st commit"
 $ git push -u shin2018 summer1
 ```
