@@ -1,3 +1,20 @@
+## サーバーの起動方法
+
+ターミナルを開いて、次のコマンドを実行。
+
+```
+$ cd projects/phaser_trial
+$ bin/webpack-dev-server
+```
+
+別のターミナルを開いて、次のコマンドを実行。
+
+```
+$ bin/rails s
+```
+
+ブラウザで http://localhost:3000 を開く。
+
 ## Sprite の作り方
 
 ```
