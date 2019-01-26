@@ -28,3 +28,7 @@ Gimp で `app/javascripts/images/player-sprite2.png` を開き、「色」→「
 Gimp で64x64の新規画像（背景は透明）を作り、ハートマークの画像を適当に作る。図柄はハートマーク以外でもよい。
 
 さきほどと同じフォルダーに　`heart.png` という名前でエクスポートする。
+
+### Step 5: ソースコードを書き換える
+
+1. [cdbfd6d](https://github.com/kuroda/phaser_trial/commit/cdbfd6d332b03e2c9746eeba9a44845f3f3f3bc5) 画像の配置
