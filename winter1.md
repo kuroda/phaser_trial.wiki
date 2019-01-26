@@ -35,3 +35,4 @@ Gimp で64x64の新規画像（背景は透明）を作り、ハートマーク�
 1. [1e2c3df](https://github.com/kuroda/phaser_trial/commit/1e2c3df133c78d58b197b2f2b0d44744698cb2d7) ストロングプレイヤーを隠す（alphaの値を0.0に）
 1. [e75d594](https://github.com/kuroda/phaser_trial/commit/e75d594d7ec11b0a7998fb35aaacab85ff7d21ab) ハートマークに当たるとプレイヤーをストロングに
 1. [862ed8e](https://github.com/kuroda/phaser_trial/commit/862ed8e2fe086e566d414df8e4cf471cdd39ebf2) ストロングプレイヤーはモンスターを倒す
+1. [5e5115f](https://github.com/kuroda/phaser_trial/commit/5e5115fb3c10b2f7091e9a48ab3368b2c5f4d2e4) 3秒でストロング状態を元に戻す
