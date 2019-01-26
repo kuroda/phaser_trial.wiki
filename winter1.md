@@ -2,11 +2,22 @@
 
 テーマ: プレイヤーをハートマークにぶつけると、3秒間「ストロング」フラグが立ってモンスターを倒せる。
 
-### Step 1: 「ストロングプレイヤー」のスプライト画像を作る
+### Step 1: ソースコードをリセットする
+
+```
+$ cd ~/projects
+$ git clone https://github.com/kuroda/phaser_trial.git winter
+$ cd winter
+$ git checkout -b winter winter-0
+$ bundle
+$ yarn
+```
+
+### Step 2: 「ストロングプレイヤー」のスプライト画像を作る
 
 Gimp で `app/javascripts/images/player-sprite2.png` を開き、「色」→「明度の反転」で画像を変換し、同じフォルダーに　`player-sprite3.png` という名前でエクスポートする。
 
-### Step 2: ハートマークの画像を作る
+### Step 3: ハートマークの画像を作る
 
 Gimp で64x64の新規画像（背景は透明）を作り、ハートマークの画像を適当に作る。図柄はハートマーク以外でもよい。
 
